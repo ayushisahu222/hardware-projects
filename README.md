@@ -20,7 +20,7 @@ Each project's section names the board it runs on, the libraries it needs and ho
 
 ## Jump Game
 
-📁 [`jump_game/paris_dino_game.ino`](jump_game/paris_dino_game.ino)
+📁 [`jump_game/jump_game.ino`](jump_game/jump_game.ino)
 
 An endless runner on a 16x2 character LCD. Paris runs along the bottom row, and you press the button to jump over the sticks and wipers coming toward Paris. You get a point for every obstacle you clear, and the game speeds up every 5 points. When you hit an obstacle, the screen shows your score and high score. Press the button to play again.
 
