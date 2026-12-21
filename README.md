@@ -4,7 +4,7 @@ A collection of the hardware projects I have made: microcontroller and single-bo
 
 | Project | What it does | Board | Main parts |
 | --- | --- | --- | --- |
-| [Dinosaur Game](#dinosaur-game) | A side-scrolling jump game ("Paris Runner") on a 16x2 LCD | Arduino Uno | 16x2 I2C LCD, push button |
+| [Jump Game](#jump-game) | A side-scrolling jump game ("Paris Runner") on a 16x2 LCD | Arduino Uno | 16x2 I2C LCD, push button |
 | [Lipgloss Detector](#lipgloss-detector) | A stand that glows and plays a chime when you put a lipgloss tube on it | Arduino Uno | HC-SR04 ultrasonic sensor, LED, buzzer |
 | [Pixel Time Table](#pixel-time-table) | An 8x8 LED clock that shows a different animated icon for each part of the day | Arduino Uno | MAX7219 8x8 LED matrix |
 
@@ -18,9 +18,9 @@ Each project's section names the board it runs on, the libraries it needs and ho
 
 ---
 
-## Dinosaur Game
+## Jump Game
 
-📁 [`dinosaur_game/paris_dino_game.ino`](dinosaur_game/paris_dino_game.ino)
+📁 [`jump_game/paris_dino_game.ino`](jump_game/paris_dino_game.ino)
 
 An endless runner on a 16x2 character LCD. Paris runs along the bottom row, and you press the button to jump over the sticks and wipers coming toward Paris. You get a point for every obstacle you clear, and the game speeds up every 5 points. When you hit an obstacle, the screen shows your score and high score. Press the button to play again.
 
